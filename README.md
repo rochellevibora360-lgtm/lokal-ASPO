@@ -21,3 +21,16 @@ Visitors should be able to:
 - HTML
 - CSS
 - JavaScript
+
+
+## DevTools Network Test
+
+Website tested: Tripadvisor – Dahican Beach
+
+- Total requests: 557
+- Total transferred: 12.3 MB
+- Total resources: 23.8 MB
+- Largest visible file: quillbot-content.js
+- Largest file size: 6,101 kB
+
+Note: The largest file was injected by a browser extension.
