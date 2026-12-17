@@ -34,3 +34,15 @@ Website tested: Tripadvisor – Dahican Beach
 - Largest file size: 6,101 kB
 
 Note: The largest file was injected by a browser extension.
+
+
+## Site Map
+
+Dahican Beach Website
+
+- Home (index.html)
+- About (pages/about.html)
+- Offerings (pages/offerings.html)
+- Gallery (pages/gallery.html)
+- Contact (pages/contact.html)
+
