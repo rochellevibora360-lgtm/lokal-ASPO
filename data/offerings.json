@@ -1,0 +1,50 @@
+[
+    {
+        "name": "Surfing",
+        "category": "Water Activities",
+        "description": "Enjoy riding the waves of Dahican Beach.",
+        "price": 500
+    },
+    {
+        "name": "Skimboarding",
+        "category": "Water Activities",
+        "description": "Try skimboarding along the shoreline.",
+        "price": 300
+    },
+    {
+        "name": "Swimming",
+        "category": "Water Activities",
+        "description": "Enjoy swimming in the sea.",
+        "price": 0
+    },
+    {
+        "name": "Beach Relaxation",
+        "category": "Beach Activities",
+        "description": "Relax and enjoy the beach scenery.",
+        "price": 0
+    },
+    {
+        "name": "Beach Photography",
+        "category": "Beach Activities",
+        "description": "Capture beautiful beach memories.",
+        "price": 200
+    },
+    {
+        "name": "Sunset Viewing",
+        "category": "Beach Activities",
+        "description": "Watch the beautiful sunset.",
+        "price": 0
+    },
+    {
+        "name": "Beach Camping",
+        "category": "Accommodation",
+        "description": "Enjoy an outdoor beach camping experience.",
+        "price": 500
+    },
+    {
+        "name": "Accommodation",
+        "category": "Accommodation",
+        "description": "Find a place to stay near the beach.",
+        "price": 1000
+    }
+]
